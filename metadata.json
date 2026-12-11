@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "단일 HTML 파일로 즐기는 30초 클래식 두더지 잡기 게임. 닉네임별 최고점수와 Top 3 랭킹을 브라우저에 저장합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
